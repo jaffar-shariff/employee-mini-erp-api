@@ -35,5 +35,18 @@ A lightweight **ERP-style REST API** for managing employees and departments, bui
 
 ---
 
+### 🕒 Attendance
+- Employee check-in / check-out
+- Worked-hours tracking
+
+## ▶️ Run locally
+```bash
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+API docs at http://127.0.0.1:8000/docs
+
 ## 📁 Project Structure
+FastAPI app (`main.py`), SQLAlchemy models, SQLite database (auto-created, not committed).
+
 
